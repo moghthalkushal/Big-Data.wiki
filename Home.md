@@ -22,3 +22,5 @@ How to start ? , use the below links for free hadopp environment
 Apache Sqoop(TM) is a tool designed for efficiently transferring bulk data between Apache Hadoop and structured datastores such as relational databases. 
 https://www.tutorialspoint.com/sqoop/sqoop_introduction.htm
 
+![Sqoop](https://github.com/moghthalkushal/myProfile/blob/master/Screen%20Shot%202017-10-17%20at%2010.30.44%20AM.png)
+
