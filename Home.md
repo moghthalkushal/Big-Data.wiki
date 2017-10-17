@@ -1,7 +1,5 @@
 # Hadoop-Hands-On Helper
 
-[![N|Solid](https://cldup.com/dTxpPi9lDf.thumb.png)](https://nodesource.com/products/nsolid)
-
 How to start ? , use the below links for free hadopp environment
 
   - http://hadoopinrealworld.com/starterkit/ (Free hadoop environment)
@@ -23,3 +21,4 @@ How to start ? , use the below links for free hadopp environment
 >Apache Sqoop
 Apache Sqoop(TM) is a tool designed for efficiently transferring bulk data between Apache Hadoop and structured datastores such as relational databases. 
 https://www.tutorialspoint.com/sqoop/sqoop_introduction.htm
+
